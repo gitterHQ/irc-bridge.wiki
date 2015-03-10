@@ -1,0 +1,1 @@
+Feel free to contribute instructions and/or screenshot on how to configure your favourite IRC client to work with Gitter's IRC Bridge!
