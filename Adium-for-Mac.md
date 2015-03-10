@@ -1,4 +1,4 @@
-Put the token you get on https://irc.gitter.im on the `Password` field:
+Put the token you get from https://irc.gitter.im in the `Password` field:
 
 ![](https://i.imgur.com/NmZUGHn.png)
 
