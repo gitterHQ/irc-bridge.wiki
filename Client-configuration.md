@@ -2,3 +2,4 @@ Feel free to contribute instructions and/or screenshot on how to configure your 
 
 - [Colloquy for Mac](Colloquy for Mac)
 - [Adium for Mac](Adium for Mac)
+- [irssi](irssi)
