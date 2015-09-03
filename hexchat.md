@@ -6,4 +6,6 @@
 
 ![](https://i.imgur.com/9QbxhQr.png)
 
+You must enter your gitter token in the `Password:` field.
+
 *YOUR_GITTER_TOKEN* is something like `a8mf85676e54a56dbef3f4148781802143b3e8c3`
