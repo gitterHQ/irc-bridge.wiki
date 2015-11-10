@@ -5,3 +5,4 @@ Feel free to contribute instructions and/or screenshot on how to configure your 
 - [irssi](irssi)
 - [hexchat](hexchat)
 - [circ](circ)
+- [IRCCloud](IRCCloud)
