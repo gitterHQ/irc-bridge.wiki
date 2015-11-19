@@ -6,3 +6,4 @@ Feel free to contribute instructions and/or screenshot on how to configure your 
 - [hexchat](hexchat)
 - [circ](circ)
 - [IRCCloud](IRCCloud)
+- [rcirc](rcirc)
