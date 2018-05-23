@@ -8,5 +8,5 @@ Feel free to contribute instructions and/or screenshot on how to configure your 
 - [IRCCloud](IRCCloud)
 - [rcirc](rcirc)
 - [Thunderbird](Thunderbird)
-- [TheLounge] (TheLounge)
+- [TheLounge](TheLounge)
 - [WeeChat](WeeChat)
