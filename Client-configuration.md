@@ -10,3 +10,4 @@ Feel free to contribute instructions and/or screenshot on how to configure your 
 - [Thunderbird](Thunderbird)
 - [TheLounge](TheLounge)
 - [WeeChat](WeeChat)
+- [ZNC](ZNC)
