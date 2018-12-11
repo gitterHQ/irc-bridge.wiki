@@ -1,0 +1,1 @@
+![ZNC Gitter](https://gist.githubusercontent.com/jgeusebroek/0578ea896bafef401f139fb00e184061/raw/293fc8a0291f830636e6a8c97f5b1932286fe9bb/znc-screenshot-gitter.png)
